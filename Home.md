@@ -6,10 +6,11 @@ Roadmap
     - Solution Parsing (see [Jammo.CsAnalysis](https://github.com/Jammo-NET/Jammo.CsAnalysis))
     - Solution Manipulation
 
-- Inspections
-    - Inspection Highlighting
-    - Inspection Configurations
-
 - Text Editor
     - Advanced Features
     - More Performance Options
+
+- Inspections
+    - Inspection Highlighting
+    - Consistent Inspection Performance
+    - Inspection Configurations
